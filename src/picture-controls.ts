@@ -45,14 +45,14 @@ const MARKUP = `
       <svg class="icon icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a.6.6 0 0 0 .92.5l10.6-6.8a.6.6 0 0 0 0-1L8.92 4.7a.6.6 0 0 0-.92.5z" /></svg>
       <svg class="icon icon-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1" /><rect x="13.8" y="5" width="4.2" height="14" rx="1" /></svg>
     </button>
+    <button class="stop icon-button steer" type="button" data-i18n-label="stop" data-i18n-title="stop">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1.5" /></svg>
+    </button>
     <button class="skip-back icon-button steer" type="button" data-i18n-label="skipBack" data-i18n-title="skipBack">
       <svg class="icon icon-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5a8 8 0 1 0 2.6-5.9M6.8 2.8v4h4" /><text x="12" y="16" text-anchor="middle">10</text></svg>
     </button>
     <button class="skip-ahead icon-button steer" type="button" data-i18n-label="skipAhead" data-i18n-title="skipAhead">
       <svg class="icon icon-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12.5a8 8 0 1 1-2.6-5.9M17.2 2.8v4h-4" /><text x="12" y="16" text-anchor="middle">10</text></svg>
-    </button>
-    <button class="stop icon-button steer" type="button" data-i18n-label="stop" data-i18n-title="stop">
-      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1.5" /></svg>
     </button>
     <button class="next icon-button steer" type="button" data-i18n-label="queueNext" data-i18n-title="queueNext">
       <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.2v13.6a.6.6 0 0 0 .93.5L16 12.6V19h3V5h-3v6.4L5.93 4.7A.6.6 0 0 0 5 5.2z" /></svg>

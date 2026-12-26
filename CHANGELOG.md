@@ -3,6 +3,12 @@
 Changes per version, from the user's point of view. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.1.2] - 2026-12-26
+
+### Changed
+
+- The stop button stands right beside play.
+
 ## [2.1.1] - 2026-12-26
 
 ### Changed

@@ -1,6 +1,6 @@
 [package]
 name = "audio-sync-route"
-version = "2.1.1"
+version = "2.1.2"
 description = "Zwei Tonspuren gleichzeitig auf getrennten Ausgabegeräten wiedergeben"
 authors = ["keksgauner"]
 edition = "2024"
